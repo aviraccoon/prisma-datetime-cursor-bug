@@ -1,0 +1,9 @@
+{
+  "name": "prisma-datetime-cursor-bug",
+  "private": true,
+  "dependencies": {
+    "@prisma/adapter-mariadb": "^7.4.2",
+    "@prisma/client": "^7.4.2",
+    "prisma": "^7.4.2"
+  }
+}

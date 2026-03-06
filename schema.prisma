@@ -1,0 +1,16 @@
+generator client {
+  provider        = "prisma-client-js"
+  previewFeatures = ["driverAdapters"]
+}
+
+datasource db {
+  provider = "mysql"
+}
+
+model Event {
+  appId     Int
+  createdAt DateTime @db.Date
+  value     Int
+
+  @@id([appId, createdAt])
+}
